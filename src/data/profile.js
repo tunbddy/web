@@ -1,14 +1,14 @@
 export const profile = {
-  name: '张家诚',
-  nameEn: 'ZHANG JIACHENG',
-  mark: '张',
+  name: 'NYXEL',
+  nameEn: 'Nightwalker',
+  mark: 'N',
   role: '全球科技与 AI 导航门户',
   title: '前端工程师 · 国际化体验',
   email: '2028372415@qq.com',
   location: 'Remote · 面向全球用户',
   avatar: '/assets/avatar.svg',
   bio: [
-    '你好，我是张家诚，一名专注国际化体验的前端工程师，长期为科技品牌与开发者产品打造高完成度的展示型站点。',
+    '你好，我是 NYXEL，一名专注国际化体验的前端工程师，长期为科技品牌与开发者产品打造高完成度的展示型站点。',
     '这个由我维护的导航门户，把国外主流的 AI 工具、硬件厂商、软件平台与开发者资源整理成一张可快速检索的卡片网络，希望帮你在第一时间抵达真正需要的那一个入口。',
   ],
   stats: [

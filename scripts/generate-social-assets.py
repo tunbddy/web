@@ -90,7 +90,7 @@ def build_og_cover():
     draw.text((margin + 44, 88), badge_text, font=badge_font, fill=TEXT_SOFT)
 
     # 姓名与角色
-    draw.text((margin, 196), "张家诚", font=name_font, fill=TEXT)
+    draw.text((margin, 196), "NYXEL", font=name_font, fill=TEXT)
     draw.text((margin, 356), "全球科技与 AI 导航门户", font=role_font, fill=TEXT_SOFT)
 
     # 品牌渐变下划线
@@ -102,8 +102,8 @@ def build_og_cover():
 
     # 右下角品牌字标
     mark_font = ImageFont.truetype(FONT_BOLD, 176)
-    mark_w = draw.textlength("张", font=mark_font)
-    draw.text((width - margin - mark_w, 356), "张", font=mark_font, fill=brand_color_at(0.55))
+    mark_w = draw.textlength("N", font=mark_font)
+    draw.text((width - margin - mark_w, 356), "N", font=mark_font, fill=brand_color_at(0.55))
 
     canvas.convert("RGB").save(PUBLIC / "og-cover.png", optimize=True)
 
@@ -116,7 +116,7 @@ def build_apple_touch_icon():
 
     draw = ImageDraw.Draw(canvas)
     font = ImageFont.truetype(FONT_BOLD, 108)
-    text = "张"
+    text = "N"
     left = (size - draw.textlength(text, font=font)) / 2
     draw.text((left, 28), text, font=font, fill=TEXT)
 

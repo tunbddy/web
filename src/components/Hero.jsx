@@ -46,7 +46,7 @@ export default function Hero() {
         <div className="hero__lead">
           <span className="eyebrow hero__anim hero__anim--1">
             <span className="eyebrow__dot" />
-            张家诚 · Global Tech Index 2026
+            NYXEL · Global Tech Index 2026
           </span>
 
           <h1 className="hero__title">
